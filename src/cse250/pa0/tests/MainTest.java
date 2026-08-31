@@ -23,15 +23,15 @@ public class MainTest {
         // There is also an assertFalse method...(hint hint)
         // The first argument is optional and will be displayed if the assertion
         // fails...make sure to update that message to be consistent
-        assertTrue("UBIT is empty", actualUBIT.isEmpty());
-        assertTrue("UBIT is empty", actualGITHUB.isEmpty());
+        assertTrue("UBIT is empty", !actualUBIT.isEmpty());
+        assertTrue("UBIT is empty", !actualGITHUB.isEmpty());
 
         // assertEquals will check to see if the expected result is equal to the
         // actual result. The second argument is the expected value, and the
         // third is the actual value.
         // The first argument is optional, and will be displayed if the assertion
         // fails.
-        assertEquals("Incorrect UBIT", "", actualUBIT);
-        assertEquals("Incorrect GITHUB", "", actualGITHUB);
+        assertEquals("Incorrect UBIT", "fiadhoss", actualUBIT);
+        assertEquals("Incorrect GITHUB", "dashbgw-debug", actualGITHUB);
     }
 }
