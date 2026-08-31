@@ -3,7 +3,7 @@ package cse250.pa0;
 public class Main {
 
     private static String YOUR_UBIT   = "fiadhoss";
-    private static String YOUR_GITHUB = "dashbgw-debug";
+    private static String YOUR_GITHUB = "etup-template";
 
     public static String getUBIT() {
 	return YOUR_UBIT;
